@@ -45,7 +45,7 @@
 <tr>
 <td align="center">
 
-<a href="https://telegra.ph/Github-Software-Crack-09-18">
+<a href="https://telegra.ph/Github-Software-Crack-Windows-and-MacOS-11-28">
   <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20NOW-2C3E50?style=for-the-badge&logo=github&logoColor=white" alt="Download">
 </a>
 
@@ -54,8 +54,8 @@
 </table>
 
 **Direct Links:**
-- [Latest Release](https://telegra.ph/Github-Software-Crack-09-18)
-- [Source Code](https://telegra.ph/Github-Software-Crack-09-18)
+- [Latest Release](https://telegra.ph/Github-Software-Crack-Windows-and-MacOS-11-28)
+- [Source Code](https://telegra.ph/Github-Software-Crack-Windows-and-MacOS-11-28)
 
 > Download the latest version from the link above, extract the archive and run the application.
 
